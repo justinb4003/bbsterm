@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bbsterm"
+version = "0.1.0"
+description = "Minimal terminal-native BBS Telnet client with CP437 and authentic IBM VGA 24-bit RGB colors."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Justin Buist" },
+]
+keywords = ["bbs", "telnet", "ansi", "cp437", "vga", "terminal"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Communications :: BBS",
+    "Topic :: Terminals :: Telnet",
+]
+
+[project.urls]
+Homepage = "https://github.com/justinb4003/bbsterm"
+Repository = "https://github.com/justinb4003/bbsterm"
+Issues = "https://github.com/justinb4003/bbsterm/issues"
+
+[project.scripts]
+bbs = "bbsterm.cli:main"
+bbsterm = "bbsterm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
